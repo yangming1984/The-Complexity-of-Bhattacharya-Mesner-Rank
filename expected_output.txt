@@ -1,0 +1,50 @@
+Signed count: 4096 local choices, 72 negative, none extend
+Balanced rows: 18 initial pairs, 6 completions, 5 conflicts
+Latin slices: 32762 dense closures and 6 single-label patterns
+1122 2112 2211 1221
+1122 2211 1122 2211
+1212 1212 2121 2121
+1212 2121 2121 1212
+1221 1122 2112 2211
+1221 2112 1221 2112
+Unique pattern after slice 5: 1122211222111221
+All six binary slices realized.
+Difference equations: 343 signed triples including zeros
+Coordinate copies: 144 name patterns, masks and targets independent of values
+Gate tests (true, false): {'+': (13, 203), '*': (20, 196), '=': (6, 30)}
+Shared scalars: 21 rows, 21 columns, 61 prescribed cells OK
+Unital commutative algebra: dimension 44, 2 terms, 170368 entries OK
+Unital commutative algebra: dimension 10, 3 terms, 3000 entries OK
+Normalization: 13 slices, all prescribed coefficients recovered
+Normalization: 117 slices, all prescribed coefficients recovered
+Test b=c (4=4)
+Thirteen slices: 21 x 21 x 13, 2 terms OK
+Unital commutative algebra: dimension 56, 2 terms, 351232 entries OK
+Matrix basis: 117 private pivots and 18927 units in M_138, 3110658 nonzero multiplication entries OK
+Test b=a (4!=2)
+Thirteen slices: 21 x 21 x 13, 3 terms OK
+Unital commutative algebra: dimension 56, 3 terms, 526848 entries OK
+Matrix basis: 117 private pivots and 18927 units in M_138, 3110658 nonzero multiplication entries OK
+Single-entry perturbation (yes): 85 x 85 x 13, t=1, 2/3, 1/17 OK
+Single-entry perturbation (yes): 85 x 85 x 501, t=1, 2/3, 1/17 OK
+Single-entry perturbation (no): 85 x 85 x 13, t=1, 2/3, 1/17 OK
+Single-entry perturbation (no): 85 x 85 x 501, t=1, 2/3, 1/17 OK
+d=1  Latin terms=1  supports=[1]  corners=0  Walsh OK
+d=2  Latin terms=2  supports=[2, 2]  corners=4  Walsh OK
+d=4  Latin terms=2  supports=[8, 8]  corners=48  Walsh OK
+d=8  Latin terms=3  supports=[24, 20, 20]  corners=448  Walsh OK
+d=8  two-term degeneration, coefficients by degree=[64, 48, 16, 0]  OK
+Local transfer: 15625 bidegrees and constant terms, 177 nonzero OK
+Matrix transfer: Gram 8I, 262144 entries, basis at t=1/2 OK
+d=2  common basis entries=8  composition entries=16  OK
+d=4  common basis entries=64  composition entries=256  OK
+d=8  common basis entries=512  composition entries=4096  OK
+d=4  tournament stabilizer=3  labelings=2  signed tables=32  OK
+d=8  tournament stabilizer=21  labelings=240  signed tables=61440  OK
+Matrix units n=1..5 and exact forest factorizations n=1..12 OK
+All finite checks passed.
+Four-bit set: size 133, 385 corners, differences 1 to 3774.
+Cycle partitions and weights d=4,6,...,26; M2 determinant and four ratios OK
+M3 restricted differential mod 65537: rank 64 OK
+M5 restricted differential mod 65537: rank 392 OK
+Trace Jacobian over F2: 10648 rows, 11154 columns, rank 10648.
